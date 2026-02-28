@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Enter Phone</title></head>
+<body>
+  <h2>Enter M-Pesa Phone</h2>
+  <form method="POST" action="/pay">
+    <input type="hidden" name="purchase_id" value="{{ purchase_id }}">
+    <input type="text" name="phone" placeholder="07XXXXXXXX or 2547XXXXXXXX" required>
+    <button type="submit">Pay Now</button>
+  </form>
+</body>
+</html>

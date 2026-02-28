@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WiFi Packages</title>
+</head>
+<body>
+    <h2>Select WiFi Package</h2>
+
+    {% for plan in plans %}
+        <form method="POST" action="/select_plan">
+            <input type="hidden" name="ip" value="{{ ip }}">
+            <input type="hidden" name="mac" value="{{ mac }}">
+            <input type="hidden" name="plan_id" value="{{ plan.id }}">
+
+            <button type="submit">
+                {{ plan.name }} - Ksh {{ plan.amount_ksh }}
+            </button>
+        </form>
+        <br>
+    {% endfor %}
+</body>
+</html>
